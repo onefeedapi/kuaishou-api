@@ -61,3 +61,9 @@ python3 report.py --live "乡村美食" --max-price 0.02
 仅显式使用 `--live` 才发起查询。每次运行只取一页，不会自动翻页或重试。上限单位为美元。空结果或部分异常也可能收费，请核对回执。单页样本不能代表全平台。
 
 Each live run creates a new request. Empty pages and some errors can incur charges. Check the receipt before running again. Never share credentials or raw customer records in issues.
+
+**[快手短视频时长分组](https://onefeedapi.com/zh/apis/kuaishou/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=kuaishou-api&utm_content=field_note)**
+
+先核对样本中时长未知和图集的条数，再统计短视频占比。时长缺失的作品不应计入 60 秒以内。
+
+Report unknown durations next to the distribution so the denominator is clear.
